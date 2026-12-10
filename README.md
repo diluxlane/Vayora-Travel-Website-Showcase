@@ -15,6 +15,8 @@ A travel agency website, recreated and adapted by Zyberlane.
 
 ---
 
+![Project Preview](./4-cover-vayora.webp)
+
 ## Overview
 
 Vayora is a travel agency website with a 197-frame canvas hero, destination discovery, dynamic galleries and an animated global-connectivity map. Search validates dates and guest counts and reports demo status; nothing is booked, sold or collected.
