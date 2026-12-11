@@ -1,5 +1,7 @@
 <div align="center">
 
+This is a concept project, built as a portfolio piece rather than a live commercial site.
+
 # VAYORA
 
 Inspired by Alagappan.
